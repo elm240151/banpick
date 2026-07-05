@@ -7,7 +7,7 @@ interface PlayerListProps {
   onReorder?: (fromIdx: number, toIdx: number) => void;
 }
 
-export default function PlayerList({ players, hostId }: PlayerListProps) {
+export default function PlayerList({ players }: PlayerListProps) {
   const sorted = [...players].sort((a, b) => a.original_order - b.original_order);
 
   return (

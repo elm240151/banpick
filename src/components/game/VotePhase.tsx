@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import type { Player, Vote } from '../../types';
 import { supabase } from '../../lib/supabase';
-import Button from '../ui/Button';
 
 interface VotePhaseProps {
   gameId: string;
